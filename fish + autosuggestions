@@ -1,0 +1,40 @@
+👉 We use fish to make working with Kubernetes easier and faster.
+🚀 Why DevOps engineers like Fish with Kubernetes
+
+Autosuggestions (Huge productivity boost)
+When working with kubectl, commands get long:
+
+kubectl get pods -n production
+kubectl describe pod api-server-7d8f9
+kubectl rollout restart deployment backend
+
+Fish:
+
+Suggests previous commands
+Autocompletes arguments
+Learns from your history
+That means:
+Fewer typos
+Faster workflows
+Less cognitive load ✔️
+
+
+Set Fish as Default Shell
+install fish
+
+sudo apt-get install fish
+
+Check where fish is installed
+
+which fish
+
+Typical output:
+
+/usr/bin/fish
+
+Change your default shell  
+
+chsh -s /usr/bin/fish
+
+logout and login again
+
